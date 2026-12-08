@@ -1,9 +1,9 @@
 {
   "index": "NIFTY 50",
   "trend_regime": "Bullish",
-  "close": 25698.9,
-  "ema50": 24494.79,
-  "ema200": 24190.31,
-  "as_of": "2026-12-04",
+  "close": 25921.2,
+  "ema50": 24550.72,
+  "ema200": 24207.54,
+  "as_of": "2026-12-07",
   "based_on": "Previous daily close"
 }
